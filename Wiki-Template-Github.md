@@ -30,4 +30,8 @@ Bugs/problems
 
 # License
 
-Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
+Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
+
+***
+### Author
+_Nina Tanneberger 2018_
