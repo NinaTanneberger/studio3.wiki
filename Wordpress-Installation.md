@@ -17,7 +17,7 @@ Wordpress: https://en-au.wordpress.org/download/
 
 # Installation Instructions
 
-1. Download and extract the folder `wordpress`. Add this to your `htdocs` folder within `xampp`. Ie: `C:\xampp/htdocs/wordpress`
+1. Download and extract the folder `wordpress`. Add this to your `htdocs` folder within `xampp`. Ie: `C:/xampp/htdocs/wordpress`
 2. Run from your local host: `http://localhost/GitHub/wordpress/` and follow the instructions there.
 3. When I installed I received an error and could not install without some other details. See troubleshooting section.
 
@@ -37,7 +37,7 @@ If you experience this [issue](https://github.com/NinaTanneberger/studio3/issues
 
 `define('DB_USER', 'username_here');` to `define('DB_USER', 'root);`
 
-`define('DB_PASSWORD', 'password_here');` to `define('DB_PASSWORD', 'password');` or `define('DB_PASSWORD', '')' _to have no password_
+`define('DB_PASSWORD', 'password_here');` to `define('DB_PASSWORD', 'password');` or `define('DB_PASSWORD', '')` _to have no password_
 
 4. Then go to `File > Save As` and save it as a new name `wp-config.php`
 
