@@ -21,7 +21,7 @@ The process for this project will be a hybrid of Agile and Waterfall management 
 There are many tasks that cannot be started until the last is complete ie: cannot create mockups without wireframes. This is part of the waterfall process where tasks will be laid out and unable to begin until the tasks beforehand are achieved. In this instance a Gantt chart is desirable. One has been created based on Github, however it does not function fully as a Gantt should with the actual due dates. What it does do however is show which tasks need to be done in order for the next to begin.
 
 
-# Agile
+## Agile
 Agile comes in when a task needs to be broken down into stages of development. An example would be this:
 * task is to create the mockups
 * without the wireframes, the mockups cannot be done - waterfall process
