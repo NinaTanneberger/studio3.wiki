@@ -47,7 +47,15 @@ If you experience this [issue](https://github.com/NinaTanneberger/studio3/issues
 This has not been fully testing on multiple devices yet so more issues will likely be logged through the project. 
 
 # License
-Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
+Wordpress: GNU General Public License.
+
+Github: Creative Commons Attribution license. End-User License Agreement.
+
+Xampp: GNU General Public Licence.
+
+Mamp: GNU General Public Licence.
+
+Project: Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
 
 ***
 ### Author
