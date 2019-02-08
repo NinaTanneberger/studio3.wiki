@@ -1,4 +1,4 @@
-#Project Management Details
+# Project Management Details
 The project is managed by Nina Tanneberger who handles all of the issues and maintains the wiki.
 
 The next contributor, Robert Haubt, is the project facilitator who assists in issues and mentors the project.
