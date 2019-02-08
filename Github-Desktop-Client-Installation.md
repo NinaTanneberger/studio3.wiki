@@ -60,7 +60,6 @@ If you have problems with the GitHub push it can be related to your wordpress se
 At the time of this wiki (8/2/19) no other devices have attempted to connect to the repository. This will be updated once a test has been run to locate bugs and fixes.
 
 # License
-
 Wordpress: GNU General Public License.
 
 Github: Creative Commons Attribution license. End-User License Agreement.
@@ -69,7 +68,7 @@ Xampp: GNU General Public Licence.
 
 Mamp: GNU General Public Licence.
 
-Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
+Project: Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
 
 ***
 ### Author
