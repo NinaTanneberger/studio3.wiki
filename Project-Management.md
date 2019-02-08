@@ -37,7 +37,7 @@ Includes [Google Sheets](https://www.google.com/sheets/about/),
 [Slides](https://www.google.com/slides/about/).
 * [Figma:](https://www.figma.com/) [license uncertain](https://www.figma.com/summary-of-policy/).
 * [Adobe Creative Cloud:](https://www.adobe.com/au/creativecloud) Includes: Photoshop, Illustrator, InDesign, Lightroom, Acrobat, Behance, Portfolio. [License details.](https://www.adobe.com/au/legal/terms.html).
-* [Windows 10:] Includes general programs. (https://www.microsoft.com/en-au/software-download/windows10) [License](https://www.microsoft.com/en-au/servicesagreement/)
+* [Windows 10:](https://www.microsoft.com/en-au/software-download/windows10) Includes general programs.  [License](https://www.microsoft.com/en-au/servicesagreement/)
 * [Microsoft Office:](https://products.office.com/) Includes Word, Excel, Powerpoint. [License](https://www.microsoft.com/en-au/servicesagreement/)
 
 
