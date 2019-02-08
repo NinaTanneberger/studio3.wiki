@@ -61,7 +61,7 @@ At the time of this wiki (8/2/19) no other devices have attempted to connect to 
 
 # License
 
-MediaWiki: Creative Commons Attribution-ShareAlike License.
+Wordpress: GNU General Public License.
 
 Github: Creative Commons Attribution license. End-User License Agreement.
 
