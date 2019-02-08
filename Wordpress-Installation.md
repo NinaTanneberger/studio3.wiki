@@ -13,38 +13,26 @@ Xampp: https://www.apachefriends.org/index.html
 
 Mamp: https://www.mamp.info/en/
 
-Wordpress: https://en-au.wordpress.org/download/
+Instant Wordpress: https://instantwp.com/
 
 # Installation Instructions
 
-1. Download and extract the folder `wordpress`. Add this to your `htdocs` folder within `xampp`. Ie: `C:/xampp/htdocs/wordpress`
-2. Run from your local host: `http://localhost/GitHub/wordpress/` and follow the instructions there.
-3. When I installed I received an error and could not install without some other details. See troubleshooting section.
+1. Download and extract the folder `IWP-v5.3.6-Win`. Add this to your `htdocs` folder within `xampp`. Ie: `C:/xampp/htdocs/IWP-v5.3.6-Win`.
+2. Open this folder and run `Start-InstantWP.bat`. Go through the opening messages and click `Do Not Show Again` if you wish.
+3. 
 
 # User Guide
-From [this link](https://websitesetup.org/) you can find information on how to use Wordpress.
-
-[Link](https://wordpress.com/create/) to Wordpress main website.
+From [this link]() you can find information on how to use Instant Wordpress.
 
 # Troubleshooting Guide
 If you experience this [issue](https://github.com/NinaTanneberger/studio3/issues/15), follow these instructions:
 
-1. Navigate to `http://localhost/phpmyadmin/server_databases.php` and create a new database. Name it "wordpress" and in the dropdown scroll up to "collation" and select that. Click create.
-2. Navigate to your wordpress installation `C:/xampp/htdocs/wordpress` and open `wp-config-sample` in your text editor.
-3. Change the following code: 
-
-`define('DB_NAME', 'database_name_here');` to `define('DB_NAME', 'wordpress');`
-
-`define('DB_USER', 'username_here');` to `define('DB_USER', 'root);`
-
-`define('DB_PASSWORD', 'password_here');` to `define('DB_PASSWORD', 'password');` or `define('DB_PASSWORD', '')` _to have no password_
-
-4. Then go to `File > Save As` and save it as a new name `wp-config.php`
-
-5. Now run your localhost again `http://localhost/GitHub/wordpress/` and it will take you through the rest of the installation process.
+1.
 
 # Known Issues
 This has not been fully testing on multiple devices yet so more issues will likely be logged through the project. 
+
+Currently cannot sign in.
 
 # License
 Wordpress: GNU General Public License.
