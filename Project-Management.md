@@ -14,6 +14,24 @@ Gregory Gauthier - Graphic Designer
 
 Walter Wy Leong - Web Developer
 
+# Project Management Process
+The process for this project will be a hybrid of Agile and Waterfall management systems. The reason for this is that the project calls for a number of different solutions to planning and executing various stages of its development.
+
+## Waterfall
+There are many tasks that cannot be started until the last is complete ie: cannot create mockups without wireframes. This is part of the waterfall process where tasks will be laid out and unable to begin until the tasks beforehand are achieved. In this instance a Gantt chart is desirable. One has been created based on Github, however it does not function fully as a Gantt should with the actual due dates. What it does do however is show which tasks need to be done in order for the next to begin.
+
+
+# Agile
+Agile comes in when a task needs to be broken down into stages of development. An example would be this:
+* task is to create the mockups
+* without the wireframes, the mockups cannot be done - waterfall process
+* a first draft mockup is complete and sent to the client for approval
+* the design critique is responded to and adjusted accordingly
+
+* these micro processes reside within each waterfall task can be done multiple times
+* this method applies to most tasks within the project
+![Graphic Example](https://i.ibb.co/rc4t0H6/agile-waterfall.jpg)
+
 # Accessibility
 The Project has been split into [Milestones](https://github.com/NinaTanneberger/studio3/milestones), [Issues](https://github.com/NinaTanneberger/studio3/issues) and includes a [Kanban](https://github.com/rhaubt/rockartdatabase_v3/projects/1) for ease of workflow.
 
