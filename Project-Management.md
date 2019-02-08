@@ -20,6 +20,13 @@ The process for this project will be a hybrid of Agile and Waterfall management 
 ## Waterfall
 There are many tasks that cannot be started until the last is complete ie: cannot create mockups without wireframes. This is part of the waterfall process where tasks will be laid out and unable to begin until the tasks beforehand are achieved. In this instance a Gantt chart is desirable. One has been created based on Github, however it does not function fully as a Gantt should with the actual due dates. What it does do however is show which tasks need to be done in order for the next to begin.
 
+The bulk of the workload is mapped out in Milestones in the waterfall process.
+
+Within each milestone there are a series of sprints with various deadlines. Some will take 1-2 weeks, some more and some less.
+
+This method will ensure that client sees results immediately whilst I can map out an effective strategy from start to finish complete with room to change.
+
+This [short video](https://www.lynda.com/Business-Project-Management-tutorials/What-agile-project-management/122428/147340-4.html) will explain the difference between the two and why agile is beneficial for a project.
 
 ## Agile
 Agile comes in when a task needs to be broken down into stages of development. An example would be this:
