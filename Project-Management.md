@@ -46,7 +46,5 @@ Includes [Google Sheets](https://www.google.com/sheets/about/),
 Project: Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
 
 ***
-
-# Author
-
+### Author
 _Nina Tanneberger 2019_
