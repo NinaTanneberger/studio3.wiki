@@ -13,3 +13,12 @@ Minimum required hours weekly are 27 and I will include my hours worked at the e
 # Week 2
 
 # Week 3
+
+
+
+
+
+
+***
+### Author
+_Nina Tanneberger 2018_
