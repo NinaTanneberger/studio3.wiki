@@ -31,7 +31,7 @@ All of the programs, websites and applications used for this project can be seen
 * [Github:](https://desktop.github.com/) Creative Commons Attribution license. End-User License Agreement.
 * [Xampp:](https://www.apachefriends.org/index.html) GNU General Public Licence.
 * [Mamp:](https://www.mamp.info/en/) GNU General Public Licence.
-* [Google Drive:](https://www.google.com/drive/). GNU General Public Licence. 
+* [Google Drive:](https://www.google.com/drive/) GNU General Public Licence. 
 Includes [Google Sheets](https://www.google.com/sheets/about/), 
 [Docs](https://www.google.com/docs/about/) and 
 [Slides](https://www.google.com/slides/about/).
@@ -40,10 +40,13 @@ Includes [Google Sheets](https://www.google.com/sheets/about/),
 * [Windows 10:] Includes general programs. (https://www.microsoft.com/en-au/software-download/windows10) [License](https://www.microsoft.com/en-au/servicesagreement/)
 * [Microsoft Office:](https://products.office.com/) Includes Word, Excel, Powerpoint. [License](https://www.microsoft.com/en-au/servicesagreement/)
 
+
+# License
+
 Project: Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
 
 ***
 
-#Author
+# Author
 
 _Nina Tanneberger 2019_
