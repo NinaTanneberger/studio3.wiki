@@ -30,7 +30,7 @@ Bugs/problems
 
 # License
 
-Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
+Project: Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0).
 
 ***
 ### Author
