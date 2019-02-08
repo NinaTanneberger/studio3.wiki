@@ -46,6 +46,8 @@ There will be **bugs/issues **sections on each wiki entry.
 
 Attribution-NoDerivatives 4.0 International (CC BY-ND 4.0)
 
-
+***
+### Author
+_Nina Tanneberger 2018_
 
 
