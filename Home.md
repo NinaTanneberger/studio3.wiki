@@ -22,7 +22,7 @@ In order to run and view project files for this website you will need Wordpress,
 
 [PHPServer - MAMP - For MacOS](https://www.mamp.info/en/)
 
-[Instant Wordpress](https://instantwp.com/)
+[Wordpress](https://en-au.wordpress.org/download/)
 
 [Githube Desktop Client](https://desktop.github.com/)
 
