@@ -18,20 +18,9 @@ Wordpress: https://en-au.wordpress.org/download/
 # Installation Instructions
 
 1. Download and extract the folder `wordpress`. Add this to your `htdocs` folder within `xampp`. Ie: `C:/xampp/htdocs/wordpress`
-2. Run from your local host: `http://localhost/GitHub/wordpress/` and follow the instructions there.
-3. When I installed I received an error and could not install without some other details. See troubleshooting section.
-
-# User Guide
-From [this link](https://websitesetup.org/) you can find information on how to use Wordpress.
-
-[Link](https://wordpress.com/create/) to Wordpress main website.
-
-# Troubleshooting Guide
-If you experience this [issue](https://github.com/NinaTanneberger/studio3/issues/15), follow these instructions:
-
-1. Navigate to `http://localhost/phpmyadmin/server_databases.php` and create a new database. Name it "wordpress" and in the dropdown scroll up to "collation" and select that. Click create.
-2. Navigate to your wordpress installation `C:/xampp/htdocs/wordpress` and open `wp-config-sample` in your text editor.
-3. Change the following code: 
+2. Navigate to `http://localhost/phpmyadmin/server_databases.php` and create a new database. Name it "wordpress" and in the dropdown scroll up to "collation" and select that. Click create.
+3. Navigate to your wordpress installation `C:/xampp/htdocs/wordpress` and open `wp-config-sample` in your text editor.
+4. Change the following code: 
 
 `define('DB_NAME', 'database_name_here');` to `define('DB_NAME', 'wordpress');`
 
@@ -39,12 +28,21 @@ If you experience this [issue](https://github.com/NinaTanneberger/studio3/issues
 
 `define('DB_PASSWORD', 'password_here');` to `define('DB_PASSWORD', 'password');` or `define('DB_PASSWORD', '')` _to have no password_
 
-4. Then go to `File > Save As` and save it as a new name `wp-config.php`
+5. Then go to `File > Save As` and save it as a new name `wp-config.php`
+6. Now run your localhost `http://localhost/GitHub/wordpress/` and it will take you through the rest of the installation process.
 
-5. Now run your localhost again `http://localhost/GitHub/wordpress/` and it will take you through the rest of the installation process.
+# User Guide
+From [this link](https://websitesetup.org/) you can find information on how to use Wordpress.
+
+[Link](https://wordpress.com/create/) to Wordpress main website.
+
+# Troubleshooting Guide
+If you experience this [issue](https://github.com/NinaTanneberger/studio3/issues/15), you have not installed the database correctly and will need to revise the installation process.
 
 # Known Issues
 This has not been fully testing on multiple devices yet so more issues will likely be logged through the project. 
+
+Update Feb 13th 2019 - GitHub syncs on other devices minus the database which much be exported and imported if using on a new machine.
 
 # License
 Wordpress: GNU General Public License.
