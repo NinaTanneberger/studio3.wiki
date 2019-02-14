@@ -44,6 +44,8 @@ The Project has been split into [Milestones](https://github.com/NinaTanneberger/
 
 Much of the project is handled and maintained within Github and is using Wordpress to create the website itself. This has been synced to the repository.
 
+Client emails are being saved to a Google Drive repository along with all of the other project files to preserve the client's privacy.
+
 # 3rd Party Applications
 * [Google Drive](https://www.google.com/drive/) - this holds all of the research and working files before they are added to the repository.
 * [Figma](https://www.figma.com/) - used to create wireframes, mockups and a functioning design prototype for the site.
