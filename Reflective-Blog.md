@@ -15,7 +15,7 @@ I also conducted research on my client, it's competitors, looked at some designs
 
 I have also added a logbook which logs every session time and what I achieved within the session. I find this is much easier to keep track of my progress and tasks completed.
 
-Notes of tasks completed this week over 26.5 hours:
+### Notes of tasks completed this week over 26.5 hours:
 * Meeting went well and follow up with more items - refer to issues
 * Outline of needs this trimester - will have lectures on topics
 * Filled and gave a good indication as to how to plan the project and what to achieve in terms of goals and marketing
@@ -42,6 +42,29 @@ Notes of tasks completed this week over 26.5 hours:
 
 
 # Week 2
+Spent most of this week creating the style guide and researching the style I want to incorporate into the project. The style guide can be found in the [documentation](https://github.com/NinaTanneberger/studio3/tree/master/documentation)folder.
+
+Created a project brief for the client in order to update her on how the project will be conducted, this can be found in [documentation](https://github.com/NinaTanneberger/studio3/tree/master/documentation).
+
+Revisited my structured metadata research from last trimester, this can also be found in documentation.
+
+### Notes of tasks completed this week over 30 hours:
+* Presented Client Brief doc and Marketing Analysis
+* Researching style guide elements
+* Researching moodboard
+* One page website seems to be the way to go with the merch page directing to a difference section of the site. Maybe a few other things leading off as well
+* Began the template for my style guide
+* Looked at Adobe stock for template ideas
+* Continued my research on styles
+* Began collating my research images and information
+* Created some assets for the style guide
+* Finished the guide and printed off
+* Realised I had set the project up wrong in InDesign so I had to reformat some things. I hadn't set up for print so CMYK was not set and it was in RGB. Also had the pages at a screen resolution instead of a4
+
+* Wrote an outline for client about project goals and how it will be achieved. Just an overview for the record.
+* Revisited my research from last trimester. Found some new articles which were interesting.
+
+As a final thought on time management, I am getting all of my tasks and milestones done but I am not using my time properly. I need to start using my full days off rather than squeezing big sessions in after work on Sun-Mon which is what I have been doing. Work more on the Thurs-Fri when I have my days off work.
 
 # Week 3
 
