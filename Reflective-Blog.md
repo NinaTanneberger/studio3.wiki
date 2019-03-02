@@ -68,9 +68,30 @@ As a final thought on time management, I am getting all of my tasks and mileston
 
 # Week 3
 
+This week was a major setback for me. I began the study week tired and drained of energy, however I knew I had time to do more work later in the week so let myself rest a little. On the Sunday of the week I became extremely ill and was unable to work on anything until the following Saturday. I did do some light research and sketching of wireframes but never got to do the bulk of my work. 
 
+My strategy to catch up is to essentially shorten the amount of time I work on my project. I aim to present a HiFi wireframe to the client on Monday of week 4, then a prototype mockup on the Wednesday or Friday at the latest. This is an extremely tight deadline so I will likely not have it polished. I believe that much of my designing will be worked on more with WordPress rather than Figma as I am learning to use the interface and seeing what I can do with it and the plugins available. I would like the mockups to be an indication of the layout goals and tone, then the true design will likely change during development.
 
+I did some research on WordPress and how I was going to use it for my site, generally getting a feel for the interface. I looked into running my project off a live host so that I can work with it online through the front end. I believe this to be the best method for making this website rather than installing the files to my local directory and working on it offline. 
 
+Pros:
+* I can work directly on it anywhere I go
+* I can show the client live updates on any device
+* I can show the client how to use the interface directly as the project progresses
+* I will have the host already set up so I don't need to upload it once the project is completed
+
+Cons:
+* Limited backup options - this needs to be researched more - [one example](https://stackoverflow.com/questions/9205575/using-git-as-website-backup-tool)
+* More likely to crash or be comprimised
+* Github interaction questionable - needs more research
+
+### Notes of tasks completed this week over 10.5 hours:
+* Client Meeting #2
+* Class
+* Researched WordPress, it's interface, some plugins and how to best edit with it
+* Created a GatorHost account and explored it's interface
+* Drafted wireframes
+* Research WordPress more backend and frontend
 
 
 ***
