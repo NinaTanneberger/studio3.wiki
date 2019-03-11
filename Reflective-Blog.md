@@ -93,6 +93,31 @@ Cons:
 * Drafted wireframes
 * Research WordPress more backend and frontend
 
+# Week 4 
+As I was ill with food poisoning I could not achieve much. Once I felt better I was able to get some chunks of work done before meeting with my client on the Wednesday. I finished a HiFi wireframe and pushed the mockups back a week.
+
+### Notes of tasks completed this week over 12 hours:
+* Missed class Wednesday
+* Combing tasks that need updating and reassignment
+* Requirements emailed to Gregory Gauthier
+* Overview to Walter emailed - meeting postponed due to sickness
+* Structured metadata research from week 2 finished
+* Began drafting HiFi wireframe
+* Starting to realised I need to research WordPress a lot more but I think it will need to be fast tracked. A lot of my designing and learning will happen during the development phase of this project. With mockups I might also fast track that with an emphasis on design changes 
+
+# Week 5
+
+Did catch up on work I have missed but had to fast track my work or I would not get it all done on time.
+
+### Notes of tasks completed this week over 24 hours:
+
+* Agreed to hosting with client - setting up next week
+* Researched plugins for gallery, music player, backup management
+* Working on Mockup over several days 
+* Finished basic mockup to focus on style and layout. True design will show in development phase
+* Organising photo shoot - this Saturday 16th
+* Gregory should have designs finished this week - been talking with him
+* Closed issues, updated research
 
 ***
 ### Author
