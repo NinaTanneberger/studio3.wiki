@@ -16,6 +16,7 @@ I also conducted research on my client, it's competitors, looked at some designs
 I have also added a logbook which logs every session time and what I achieved within the session. I find this is much easier to keep track of my progress and tasks completed.
 
 ### Notes of tasks completed this week over 26.5 hours:
+
 * Meeting went well and follow up with more items - refer to issues
 * Outline of needs this trimester - will have lectures on topics
 * Filled and gave a good indication as to how to plan the project and what to achieve in terms of goals and marketing
@@ -49,6 +50,7 @@ Created a project brief for the client in order to update her on how the project
 Revisited my structured metadata research from last trimester, this can also be found in documentation.
 
 ### Notes of tasks completed this week over 30 hours:
+
 * Presented Client Brief doc and Marketing Analysis
 * Researching style guide elements
 * Researching moodboard
